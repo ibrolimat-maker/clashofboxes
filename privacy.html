@@ -128,6 +128,7 @@
             border-radius: 4px;
             display: flex;
             align-items: center;
+            gap: 10px;
         }
 
         [dir="rtl"] .policy-content h2 {
@@ -157,6 +158,7 @@
         [dir="rtl"] .policy-content li {
             padding-right: 25px;
             position: relative;
+            margin-bottom: 10px;
         }
         [dir="rtl"] .policy-content li:before {
             content: "•";
@@ -171,6 +173,7 @@
         [dir="ltr"] .policy-content li {
             padding-left: 25px;
             position: relative;
+            margin-bottom: 10px;
         }
         [dir="ltr"] .policy-content li:before {
             content: "•";
@@ -187,8 +190,23 @@
             border: 1px dashed rgba(255, 193, 7, 0.5);
             padding: 20px;
             border-radius: 10px;
-            margin: 30px 0;
+            margin: 25px 0;
             color: #fff;
+            line-height: 1.7;
+        }
+
+        .warning-box {
+            background: rgba(220, 38, 38, 0.12);
+            border: 1px solid rgba(248, 113, 113, 0.5);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 25px 0;
+            color: #fecaca;
+            line-height: 1.8;
+        }
+
+        .warning-box strong {
+            color: #fca5a5;
         }
 
         .site-footer {
@@ -230,7 +248,7 @@
             .glass-nav { padding: 0 15px; height: 60px; }
             .nav-brand .brand-link { font-size: 1.1em; }
             .lang-btn { padding: 4px 10px; font-size: 0.85em; }
-            .highlight-box { padding: 15px; margin: 20px 0; }
+            .highlight-box, .warning-box { padding: 15px; margin: 20px 0; }
         }
     </style>
 </head>
@@ -275,7 +293,7 @@
 
             <!-- 1. Information Collected -->
             <div class="lang-ar">
-                <h2>1. المعلومات التي نجمعها</h2>
+                <h2><i class="fas fa-database"></i> 1. المعلومات التي نجمعها</h2>
                 <p>لكي تعمل اللعبة بشكل صحيح ونحفظ تقدمك، نقوم بجمع البيانات التالية:</p>
                 <ul>
                     <li><strong>بيانات الحساب والمصادقة:</strong> اسم المستخدم، البريد الإلكتروني (سواء عبر التسجيل المباشر أو تسجيل الدخول بحساب Google)، والجنس (لتخصيص الشخصيات والأفاتار داخل اللعبة).</li>
@@ -284,7 +302,7 @@
                 </ul>
             </div>
             <div class="lang-en">
-                <h2>1. Information We Collect</h2>
+                <h2><i class="fas fa-database"></i> 1. Information We Collect</h2>
                 <p>For the game to work properly and save your progress, we collect the following data:</p>
                 <ul>
                     <li><strong>Account & Authentication Data:</strong> Username, Email address (via direct registration or Google Sign-In), and Gender (used to customize in-game avatars).</li>
@@ -293,9 +311,9 @@
                 </ul>
             </div>
 
-            <!-- 2. Usage -->
+            <!-- 2. Usage & Security & Anti-Phishing -->
             <div class="lang-ar">
-                <h2>2. كيف نستخدم معلوماتك وأمان البيانات</h2>
+                <h2><i class="fas fa-user-shield"></i> 2. كيف نستخدم معلوماتك وأمان البيانات</h2>
                 <p>نحن نستخدم البيانات لتحسين وتشغيل تجربة اللعب الخاصة بك:</p>
                 <ul>
                     <li>حفظ تقدمك ومقتنياتك وتأمين تسجيل الدخول التلقائي عبر تخزين جلسة الدخول بشكل مشفر على جهازك.</li>
@@ -303,9 +321,13 @@
                     <li>إرسال إشعارات وتنبيهات بخصوص المهام اليومية والصناديق والمكافآت.</li>
                     <li><strong>أمان البيانات:</strong> يتم تشفير جميع البيانات المنقولة بين التطبيق وخوادمنا باستخدام بروتوكول التشفير الآمن (HTTPS/TLS).</li>
                 </ul>
+                <div class="warning-box">
+                    <i class="fas fa-exclamation-triangle"></i> <strong>تنبيه أمني هام (عدم طلب البيانات):</strong><br>
+                    إن موقع <strong>Clash of Boxes</strong> وفريق العمل والإدارة <strong>لا يتواصلون نهائياً</strong> مع أي مستخدم عبر البريد الإلكتروني أو الرسائل الخاصة أو منصات التواصل الاجتماعي لطلب كلمة المرور أو رمز التحقق أو أي بيانات شخصية أو بنكية. يُرجى عدم مشاركة بيانات حسابك مع أي شخص يدّعي أنه من فريق الدعم.
+                </div>
             </div>
             <div class="lang-en">
-                <h2>2. How We Use Your Information & Data Security</h2>
+                <h2><i class="fas fa-user-shield"></i> 2. How We Use Your Information & Data Security</h2>
                 <p>We use the data to operate and enhance your gaming experience:</p>
                 <ul>
                     <li>Saving your progress and collectibles, and storing encrypted session tokens locally on your device for seamless login.</li>
@@ -313,15 +335,21 @@
                     <li>Sending push notifications regarding Daily Quests, boxes, and rewards.</li>
                     <li><strong>Data Security:</strong> All data transmitted between the app and our servers is encrypted in transit using HTTPS/TLS.</li>
                 </ul>
+                <div class="warning-box">
+                    <i class="fas fa-exclamation-triangle"></i> <strong>Important Security Notice (No Data Solicitation):</strong><br>
+                    The <strong>Clash of Boxes</strong> website, administration, and support team will <strong>NEVER contact any user</strong> via email, private messages, or social media to ask for your password, verification codes, or any personal or financial details. Never share your credentials with anyone claiming to represent our team.
+                </div>
             </div>
 
             <!-- 3. Sharing & Ads -->
             <div class="lang-ar">
-                <h2>3. مشاركة البيانات وخدمات الأطراف الثالثة</h2>
-                <p>نحن لا نبيع بياناتك الشخصية لأي جهة. اللعبة مجانية، ونعتمد على خدمات موثوقة لتشغيلها:</p>
+                <h2><i class="fas fa-ad"></i> 3. مشاركة البيانات والإعلانات وإخلاء المسؤولية</h2>
+                <p>نحن لا نبيع بياناتك الشخصية لأي جهة. اللعبة مجانية، ونعتمد على خدمات أطراف ثالثة موثوقة لتشغيلها:</p>
                 <ul>
                     <li><strong>خدمات المصادقة والإشعارات (Google Sign-In & Firebase):</strong> لتأمين تسجيل الدخول وإرسال الإشعارات وتحليل الأعطال.</li>
                     <li><strong>شبكات الإعلانات (Google AdMob & Huawei Ads):</strong> لعرض الإعلانات داخل اللعبة (بما في ذلك إعلانات المكافآت). قد تستخدم هذه الشبكات معرّف الإعلانات الخاص بجهازك لتقديم إعلانات مناسبة.</li>
+                    <li><strong>إخلاء المسؤولية عن محتوى الإعلانات:</strong> يتم توفير الإعلانات وعرضها تلقائياً عبر شبكات إعلانية خارجية (مثل Google AdMob)، وعليه فإن الموقع وإدارة اللعبة <strong>ليسوا مسؤولين</strong> عن طبيعة أو محتوى الإعلانات الخارجية التي تظهر للمستخدم أو عن الروابط والخدمات التابعة للمعلنين.</li>
+                    <li><strong>حظر الإعلانات الجنسية وغير اللائقة:</strong> يلتزم فريق العمل بضبط فلاتر الرقابة الصارمة في لوحات التحكم الإعلانية لحظر ومنع ظهور أي إعلانات جنسية أو إباحية أو مخالفة للآداب العامة، وفي حال ظهور أي إعلان مخالف يرجى إبلاغنا فوراً لحجبه.</li>
                 </ul>
                 <div class="highlight-box">
                     <i class="fas fa-shield-alt"></i> <strong>مجانية وآمنة:</strong>
@@ -329,11 +357,13 @@
                 </div>
             </div>
             <div class="lang-en">
-                <h2>3. Data Sharing & Third-Party Services</h2>
+                <h2><i class="fas fa-ad"></i> 3. Data Sharing, Advertisements & Disclaimer</h2>
                 <p>We never sell your personal data. The game is free and relies on trusted third-party services:</p>
                 <ul>
                     <li><strong>Authentication & Cloud Services (Google Sign-In & Firebase):</strong> To authenticate accounts, deliver notifications, and monitor app stability.</li>
                     <li><strong>Ad Networks (Google AdMob & Huawei Ads):</strong> To display in-game and rewarded ads. These networks may use your device's Advertising ID to serve relevant ads.</li>
+                    <li><strong>Ad Content Disclaimer:</strong> Advertisements are served automatically by external third-party ad networks (such as Google AdMob). Accordingly, the website and game administration are <strong>not responsible</strong> for the type or content of third-party ads displayed or for external advertiser links and services.</li>
+                    <li><strong>Blocking Sexual & Inappropriate Ads:</strong> Our team actively enforces strict ad-category blocking filters to prohibit any sexual, adult, or inappropriate advertisements. If you encounter any inappropriate ad, please report it to us immediately so we can block it.</li>
                 </ul>
                 <div class="highlight-box">
                     <i class="fas fa-shield-alt"></i> <strong>Free & Secure:</strong>
@@ -343,7 +373,7 @@
 
             <!-- 4. Permissions -->
             <div class="lang-ar">
-                <h2>4. صلاحيات التطبيق (Permissions)</h2>
+                <h2><i class="fas fa-key"></i> 4. صلاحيات التطبيق (Permissions)</h2>
                 <p>تطلب اللعبة صلاحيات محدودة جداً:</p>
                 <ul>
                     <li><strong>الإشعارات (Notifications):</strong> لتذكيرك بفتح الصناديق والمكافآت اليومية.</li>
@@ -352,7 +382,7 @@
                 </ul>
             </div>
             <div class="lang-en">
-                <h2>4. App Permissions</h2>
+                <h2><i class="fas fa-key"></i> 4. App Permissions</h2>
                 <p>The game requests very limited permissions:</p>
                 <ul>
                     <li><strong>Notifications:</strong> To remind you to open boxes and claim daily rewards.</li>
@@ -361,44 +391,52 @@
                 </ul>
             </div>
 
-            <!-- 5. Rights & Deletion -->
+            <!-- 5. Rights, Banning & Deletion -->
             <div class="lang-ar">
-                <h2>5. حقوقك وحذف الحساب والبيانات</h2>
-                <p>لديك السيطرة الكاملة على حسابك في اللعبة:</p>
+                <h2><i class="fas fa-gavel"></i> 5. حقوقك، الحظر، وحذف الحساب والبيانات</h2>
+                <p>لديك السيطرة الكاملة على حسابك، مع الالتزام بقواعد المجتمع:</p>
                 <ul>
+                    <li><strong>حظر الحسابات المخالفة:</strong> تحتفظ إدارة اللعبة بالحق في حظر أو إيقاف أي حساب يخالف شروط الخدمة أو يستخدم أدوات غش أو يسيء للآخرين، ويتم الاحتفاظ بمعرّفات الحظر اللازمة لمنع إعادة التحايل وفقاً لقواعد اللعب العادل.</li>
                     <li><strong>حذف الحساب نهائياً:</strong> يمكنك حذف حسابك وجميع بيانات تقدمك ونقاطك ومقتنياتك نهائياً في أي وقت من خلال إعدادات الملف الشخصي داخل التطبيق، أو عبر زيارة <a href="delete-account.html">صفحة طلب حذف الحساب</a>، أو بمراسلتنا عبر البريد الإلكتروني.</li>
                 </ul>
             </div>
             <div class="lang-en">
-                <h2>5. Your Rights & Account Deletion</h2>
-                <p>You have full control over your game account:</p>
+                <h2><i class="fas fa-gavel"></i> 5. Your Rights, Account Bans & Data Deletion</h2>
+                <p>You have full control over your account while adhering to our community rules:</p>
                 <ul>
+                    <li><strong>Banning Violating Accounts:</strong> Game administration reserves the right to ban or suspend any account that violates our Terms of Service, uses cheats, or abuses other players, retaining necessary ban identifiers to prevent circumvention and protect fair play.</li>
                     <li><strong>Permanent Account Deletion:</strong> You can permanently delete your account and all associated progress, points, and collectibles at any time via Profile Settings inside the app, by visiting our <a href="delete-account.html">Account Deletion Page</a>, or by contacting us via email.</li>
                 </ul>
             </div>
 
-            <!-- 6. Children Privacy -->
+            <!-- 6. Children Privacy & Age Warning -->
             <div class="lang-ar">
-                <h2>6. خصوصية الأطفال</h2>
-                <p>لعبة "Clash of Boxes" غير موجهة للأطفال دون سن 13 عاماً، ونحن لا نجمع عن قصد أي بيانات شخصية من الأطفال دون هذا السن. إذا علمت أن طفلاً قد زودنا ببيانات شخصية، يرجى التواصل معنا لحذفها فوراً.</p>
+                <h2><i class="fas fa-child"></i> 6. تنبيه هام بخصوص الأطفال والفئة العمرية</h2>
+                <div class="warning-box">
+                    <i class="fas fa-user-lock"></i> <strong>تنبيه للأطفال وأولياء الأمور (16+):</strong><br>
+                    لعبة وخدمات <strong>"Clash of Boxes"</strong> مخصصة للمستخدمين الذين تبلغ أعمارهم <strong>16 عاماً فأكثر</strong>، وهي <strong>غير موجهة للأطفال</strong> دون سن 13 أو 16 عاماً. يُرجى من الأطفال عدم إنشاء حسابات أو استخدام التطبيق دون إشراف وموافقة ولي الأمر القانوني. نحن لا نجمع عن قصد أي بيانات شخصية من الأطفال، وفي حال اكتشاف أي حساب يعود لطفل دون السن القانوني، سيتم حذفه فوراً مع جميع بياناته.
+                </div>
             </div>
             <div class="lang-en">
-                <h2>6. Children's Privacy</h2>
-                <p>"Clash of Boxes" is not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal data, please contact us so we can delete it immediately.</p>
+                <h2><i class="fas fa-child"></i> 6. Important Notice Regarding Children & Age Restriction</h2>
+                <div class="warning-box">
+                    <i class="fas fa-user-lock"></i> <strong>Notice to Children & Parents (16+):</strong><br>
+                    The <strong>"Clash of Boxes"</strong> game and services are intended for users aged <strong>16 years and older</strong> and are <strong>NOT directed to children</strong> under 13 or 16. Children must not create accounts or use the application without legal parental supervision and consent. We do not knowingly collect personal data from children, and if any underage account is discovered, it and all its associated data will be deleted immediately.
+                </div>
             </div>
 
             <!-- 7. Contact -->
             <div class="lang-ar">
-                <h2>7. اتصل بنا</h2>
-                <p>إذا كان لديك أي استفسار حول سياسة الخصوصية أو بياناتك، فريق الدعم هنا للمساعدة:</p>
+                <h2><i class="fas fa-envelope"></i> 7. اتصل بنا</h2>
+                <p>إذا كان لديك أي استفسار حول سياسة الخصوصية أو للإبلاغ عن إعلان مخالف، فريق الدعم هنا للمساعدة:</p>
                 <p>
                     <i class="fas fa-envelope"></i> البريد الإلكتروني: support@clashofboxes.com<br>
                     <i class="fas fa-globe"></i> الموقع الرسمي: https://clashofboxes.com
                 </p>
             </div>
             <div class="lang-en">
-                <h2>7. Contact Us</h2>
-                <p>If you have any questions about this Privacy Policy or your data, our support team is here to help:</p>
+                <h2><i class="fas fa-envelope"></i> 7. Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy or wish to report an inappropriate ad, our support team is here to help:</p>
                 <p>
                     <i class="fas fa-envelope"></i> Email: support@clashofboxes.com<br>
                     <i class="fas fa-globe"></i> Website: https://clashofboxes.com
