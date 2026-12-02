@@ -10,6 +10,8 @@
   <meta name="author" content="Clash of Boxes Official" />
   <link rel="canonical" href="https://clashofboxes.com/" />
   <meta name="theme-color" content="#090A14" />
+  <!-- Google Play App Association Meta Tag -->
+  <meta name="google-play-app" content="app-id=com.ibrahim.neizad" />
 
   <!-- Open Graph / Social & WhatsApp Preview -->
   <meta property="og:type" content="website" />
@@ -38,6 +40,8 @@
         "name": "Clash of Boxes - صراع الصناديق",
         "alternateName": ["صراع الصناديق", "أسرار الصناديق", "اسرار الصناديق", "لعبة الصناديق", "Clash of Boxes Arena"],
         "url": "https://clashofboxes.com/",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.ibrahim.neizad",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.ibrahim.neizad",
         "operatingSystem": "Android 6.0+",
         "applicationCategory": "GameApplication",
         "genre": ["Strategy", "Multiplayer", "Puzzle", "Trivia", "Arcade"],
@@ -85,7 +89,7 @@
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Google Fonts: Cairo & Inter & Orbitron -->
+  <!-- Google Fonts: Cairo & Inter & Noto Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=Inter:wght@500;700;800;900&family=Noto+Sans+JP:wght@700;900&family=Noto+Sans+KR:wght@700;900&family=Noto+Sans+SC:wght@700;900&display=swap" rel="stylesheet">
@@ -322,7 +326,7 @@
             اللعبة التنافسية الجماعية الأولى التي تجمع بين الذكاء، السرعة، التخطيط، والحظ! واجه لاعبين حقيقيين في بطولات ميزان الصندوق، صراع الأرواح، كسر شيفرة الخزنة، وصناديق الإقصاء، واجمع النجوم والعملات والشرارات!
           </p>
 
-          <!-- In-Game Currency & Level Pills (From main.dart Gamer HUD) -->
+          <!-- In-Game Currency & Level Pills -->
           <div class="grid grid-cols-3 gap-3 max-w-lg mx-auto lg:mx-0 pt-1">
             <div class="p-3 rounded-2xl bg-[#141629]/90 border border-appAccentGold/40 flex items-center justify-center gap-2.5 shadow-md">
               <div class="w-8 h-8 rounded-full bg-appAccentGold/20 flex items-center justify-center text-appAccentGold">
@@ -377,7 +381,7 @@
           </div>
         </div>
 
-        <!-- Hero Interactive Phone Mockup (Exact Replica of main.dart CounterHomePage) -->
+        <!-- Hero Interactive Phone Mockup -->
         <div class="lg:col-span-5 flex justify-center">
           <div class="relative w-full max-w-[360px]">
             <!-- Outer Glow -->
@@ -396,7 +400,7 @@
                 </div>
               </div>
 
-              <!-- 1. Gamer HUD (From main.dart _buildUnifiedGamerHUD) -->
+              <!-- 1. Gamer HUD -->
               <div class="rounded-3xl bg-gradient-to-br from-[#25294A]/90 to-[#121426]/95 border border-appGold/50 p-3 shadow-lg space-y-2.5">
                 <div class="flex items-center gap-2.5">
                   <div class="relative">
@@ -479,7 +483,7 @@
                 </div>
               </div>
 
-              <!-- 4. Category Filter Bar (Arena Games vs Rewards Vault) -->
+              <!-- 4. Category Filter Bar -->
               <div class="grid grid-cols-2 gap-1.5 bg-[#141629] p-1 rounded-xl border border-white/10 text-[10px] font-black">
                 <div class="bg-gradient-to-r from-appGold to-amber-500 text-black rounded-lg py-1.5 text-center flex items-center justify-center gap-1">
                   <i class="fa-solid fa-gamepad"></i>
@@ -514,7 +518,7 @@
       </div>
     </section>
 
-    <!-- ================= 2. ALL 8 ARENA MODES + 3 REWARD SYSTEMS ================= -->
+    <!-- ================= 2. ALL 8 ARENA MODES ================= -->
     <section id="arena-modes" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-appGold/15 border border-appGold/40 text-appGold text-xs font-black">
@@ -695,7 +699,7 @@
       </div>
     </section>
 
-    <!-- ================= 3. INTERACTIVE MINI-GAMES LAB (PLAY IN BROWSER!) ================= -->
+    <!-- ================= 3. INTERACTIVE MINI-GAMES LAB ================= -->
     <section id="interactive-lab" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <div class="rounded-[36px] bg-gradient-to-b from-[#161930] to-[#0D0F1D] border-2 border-appCyan/50 p-6 sm:p-10 shadow-2xl">
         
@@ -723,9 +727,8 @@
           </div>
         </div>
 
-        <!-- TAB 1: Interactive Balance Scale Simulator (From box_scale.dart) -->
+        <!-- TAB 1: Interactive Balance Scale Simulator -->
         <div id="labPanel-scale" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <!-- Visual Balance Scale Stage -->
           <div class="lg:col-span-7 rounded-3xl bg-[#0B1120] border-2 border-appCyan/50 p-6 flex flex-col justify-between min-h-[340px] relative overflow-hidden">
             <div class="flex items-center justify-between z-10">
               <span class="px-3 py-1 rounded-xl bg-amber-500/20 border border-amber-400/50 text-amber-300 font-black text-xs sm:text-sm">
@@ -742,9 +745,7 @@
             <!-- SVG Animated Balance Scale -->
             <div class="my-6 flex flex-col items-center justify-center select-none">
               <div id="scaleBeamContainer" class="w-full max-w-md transition-transform duration-500 ease-out" style="transform: rotate(12deg);">
-                <!-- Crossbeam -->
                 <div class="h-3 w-full rounded-full bg-gradient-to-r from-appCyan via-white to-amber-400 shadow-lg relative flex items-center justify-between px-4">
-                  <!-- Left Pan (Player Boxes) -->
                   <div class="absolute -left-2 top-2 flex flex-col items-center w-28" style="transform: rotate(calc(-1 * var(--beam-angle, 12deg)));">
                     <div class="w-0.5 h-14 bg-appCyan/70"></div>
                     <div id="simLeftPanBoxes" class="min-h-[38px] flex flex-wrap justify-center gap-1 mb-1">
@@ -753,10 +754,8 @@
                     <div class="w-28 h-3.5 rounded-b-2xl bg-gradient-to-r from-sky-700 via-appCyan to-sky-700 shadow-md"></div>
                   </div>
 
-                  <!-- Center Needle -->
                   <div class="mx-auto -mt-8 w-1.5 h-10 rounded-full bg-appCyan shadow"></div>
 
-                  <!-- Right Pan (Golden Target Weight) -->
                   <div class="absolute -right-2 top-2 flex flex-col items-center w-28">
                     <div class="w-0.5 h-14 bg-amber-400/70"></div>
                     <div class="w-20 h-12 rounded-t-2xl rounded-b-lg bg-gradient-to-br from-yellow-300 via-amber-500 to-amber-800 border-2 border-yellow-200 flex flex-col items-center justify-center shadow-lg">
@@ -767,7 +766,6 @@
                   </div>
                 </div>
               </div>
-              <!-- Pillar Stand -->
               <div class="w-4 h-24 bg-gradient-to-b from-slate-300 to-slate-800 rounded-t-lg -mt-1"></div>
               <div class="w-32 h-3.5 rounded-full bg-gradient-to-r from-slate-800 via-appCyan to-slate-800"></div>
             </div>
@@ -779,14 +777,11 @@
             </div>
           </div>
 
-          <!-- 6 Weight Boxes Selector -->
           <div class="lg:col-span-5 space-y-4">
             <h3 class="text-lg font-black text-appCyan text-center" data-i18n="scaleBoxesPickTitle">
               اضغط على الصناديق الـ 6 لوضعها على الكفة:
             </h3>
-            <div id="simScaleBoxesGrid" class="grid grid-cols-3 gap-3">
-              <!-- Populated by JS -->
-            </div>
+            <div id="simScaleBoxesGrid" class="grid grid-cols-3 gap-3"></div>
             <button onclick="initScaleSimulator()" class="w-full py-3.5 rounded-2xl btn-3d-emerald text-black font-black text-sm flex items-center justify-center gap-2">
               <i class="fa-solid fa-scale-balanced"></i>
               <span data-i18n="scaleResetBtn">جولة جديدة بأوزان عشوائية</span>
@@ -794,17 +789,13 @@
           </div>
         </div>
 
-        <!-- TAB 2: Interactive Vault Cracker Simulator (From box_vault.dart) -->
+        <!-- TAB 2: Interactive Vault Cracker Simulator -->
         <div id="labPanel-vault" class="hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-6 space-y-5 text-center bg-[#0F172A] p-6 rounded-3xl border-2 border-appAmber/50">
             <div class="inline-block px-3 py-1 rounded-full bg-appAmber/20 text-appAmber text-xs font-black" data-i18n="vaultSimBadge">
               🔐 المرحلة 1: الخزنة الكبرى (5 أرقام سرية)
             </div>
-            <!-- 5 Vault Digits Row -->
-            <div id="simVaultDigitsRow" class="flex items-center justify-center gap-2.5" dir="ltr">
-              <!-- Populated by JS -->
-            </div>
-            <!-- Hint Box -->
+            <div id="simVaultDigitsRow" class="flex items-center justify-center gap-2.5" dir="ltr"></div>
             <div class="p-4 rounded-2xl bg-gradient-to-r from-indigo-950 to-purple-950 border border-appAmber/60">
               <div class="text-xs text-indigo-300 font-bold mb-1" data-i18n="vaultHintHeader">🔍 تلميح الخزنة للرقم الحالي:</div>
               <div id="simVaultHint" class="text-base sm:text-lg font-black text-white">...</div>
@@ -812,18 +803,15 @@
             <div id="simVaultFeedback" class="text-sm font-black text-appGold min-h-[24px]"></div>
           </div>
 
-          <!-- 1-9 Keypad -->
           <div class="lg:col-span-6 space-y-3">
-            <div id="simVaultKeypad" class="grid grid-cols-3 gap-3" dir="ltr">
-              <!-- 1 to 9 buttons populated by JS -->
-            </div>
+            <div id="simVaultKeypad" class="grid grid-cols-3 gap-3" dir="ltr"></div>
             <button onclick="initVaultSimulator()" class="w-full py-3 rounded-2xl bg-appAmber text-black font-black text-sm hover:brightness-110 transition-all">
               <i class="fa-solid fa-key"></i> <span data-i18n="vaultNewCodeBtn">توليد شيفرة خزنة جديدة</span>
             </button>
           </div>
         </div>
 
-        <!-- TAB 3: Interactive Clash of Souls Simulator (From box_souls.dart) -->
+        <!-- TAB 3: Interactive Clash of Souls Simulator -->
         <div id="labPanel-souls" class="hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-5 space-y-4 bg-[#161326] p-5 rounded-3xl border-2 border-appCrimson/50">
             <div class="flex items-center justify-between">
@@ -843,9 +831,7 @@
           </div>
 
           <div class="lg:col-span-7">
-            <div id="simSoulsGrid" class="grid grid-cols-4 gap-2.5">
-              <!-- 12 Sample Boxes populated by JS -->
-            </div>
+            <div id="simSoulsGrid" class="grid grid-cols-4 gap-2.5"></div>
           </div>
         </div>
 
@@ -866,17 +852,13 @@
         </p>
       </div>
 
-      <!-- 20 Items Grid (Exact match from box_souls.dart kSoulBoxItemsCatalog) -->
-      <div id="soulsCatalogGrid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-3.5">
-        <!-- Populated by JS from kSoulBoxItemsCatalog -->
-      </div>
+      <div id="soulsCatalogGrid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-3.5"></div>
     </section>
 
-    <!-- ================= 5. LOYALTY STREAK, LEVEL BOXES & QUESTS (dailyStreakBoxes.dart & quests_page.dart) ================= -->
+    <!-- ================= 5. LOYALTY STREAK, LEVEL BOXES & QUESTS ================= -->
     <section id="rewards-streak" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         
-        <!-- Daily Streak 10 Days + Golden Box -->
         <div class="game-card-3d rounded-3xl p-6 border-2 border-appGold/60 space-y-4">
           <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-appAccentGold to-orange-600 flex items-center justify-center text-black text-2xl shadow-lg">
             <i class="fa-solid fa-fire-flame-curved"></i>
@@ -887,7 +869,6 @@
           </p>
         </div>
 
-        <!-- Level Boxes & VIP Referral -->
         <div class="game-card-3d rounded-3xl p-6 border-2 border-appPurple/60 space-y-4">
           <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-400 to-purple-800 flex items-center justify-center text-white text-2xl shadow-lg">
             <i class="fa-solid fa-trophy"></i>
@@ -898,7 +879,6 @@
           </p>
         </div>
 
-        <!-- Evolving Quests & Collectibles -->
         <div class="game-card-3d rounded-3xl p-6 border-2 border-appEmerald/60 space-y-4">
           <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-400 to-teal-700 flex items-center justify-center text-black text-2xl shadow-lg">
             <i class="fa-solid fa-gem"></i>
@@ -912,20 +892,17 @@
       </div>
     </section>
 
-    <!-- ================= 6. THE GRAND DOWNLOAD BOX AT THE BOTTOM (مربع التحميل في الأسفل) ================= -->
+    <!-- ================= 6. THE GRAND DOWNLOAD BOX AT THE BOTTOM ================= -->
     <section id="download-box" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
       <div class="relative rounded-[40px] bg-gradient-to-br from-[#231D38] via-[#131528] to-[#0A0C18] border-[3px] border-appGold p-6 sm:p-12 shadow-[0_0_60px_rgba(240,185,11,0.25)] overflow-hidden">
         
-        <!-- Decorative Corner Glows -->
         <div class="absolute -top-24 -right-24 w-72 h-72 bg-appGold/20 rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-appEmerald/20 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           
-          <!-- App Icon & Core Specs -->
           <div class="lg:col-span-8 space-y-6">
             <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-start">
-              <!-- 3D App Icon -->
               <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-[30px] bg-gradient-to-br from-appAccentGold via-appGold to-amber-700 p-1 shadow-2xl shrink-0 animate-float">
                 <div class="w-full h-full rounded-[26px] bg-[#101223] flex flex-col items-center justify-center relative overflow-hidden">
                   <div class="text-5xl mb-1">📦⚔️</div>
@@ -947,7 +924,6 @@
               </div>
             </div>
 
-            <!-- Detailed Technical Specs Grid -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
               <div class="p-3.5 rounded-2xl bg-black/40 border border-white/10 text-center">
                 <div class="text-appGold font-black text-lg">4.9 ★</div>
@@ -967,7 +943,6 @@
               </div>
             </div>
 
-            <!-- Included Features Checklist -->
             <div class="flex flex-wrap gap-2.5 pt-1">
               <span class="px-3 py-1.5 rounded-xl bg-white/5 border border-white/10 text-xs font-bold text-white/85 flex items-center gap-1.5">
                 <i class="fa-solid fa-check text-appEmerald"></i> <span data-i18n="dlFeat1">بطولات أونلاين فورية</span>
@@ -981,14 +956,14 @@
             </div>
           </div>
 
-          <!-- Google Play Download Action Column -->
+          <!-- Google Play Download Action Column (FIXED LINK) -->
           <div class="lg:col-span-4 flex flex-col items-center justify-center bg-[#090A14]/90 p-6 rounded-3xl border-2 border-appGold/50 space-y-4 text-center shadow-xl">
             <div class="text-xs font-black text-appGold uppercase tracking-wider" data-i18n="dlReadyTag">
               رابط التحميل المباشر من المتجر
             </div>
 
             <!-- Primary Google Play Button -->
-            <a id="googlePlayDownloadLink" href=https://play.google.com/store/apps/details?id=com.ibrahim.neizad&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" class="w-full py-4 px-6 rounded-2xl btn-3d-gold text-black font-black flex items-center justify-center gap-3 text-lg shadow-lg">
+            <a id="googlePlayDownloadLink" href="https://play.google.com/store/apps/details?id=com.ibrahim.neizad" target="_blank" rel="noopener noreferrer" class="w-full py-4 px-6 rounded-2xl btn-3d-gold text-black font-black flex items-center justify-center gap-3 text-lg shadow-lg">
               <i class="fa-brands fa-google-play text-3xl"></i>
               <div class="text-start leading-tight">
                 <div class="text-[10px] font-extrabold uppercase opacity-80">GET IT ON</div>
@@ -1013,7 +988,7 @@
 
   </main>
 
-  <!-- ================= FOOTER (تمت إضافة الروابط هنا) ================= -->
+  <!-- ================= FOOTER ================= -->
   <footer class="border-t border-white/10 bg-[#06070E] py-10 px-4 sm:px-6 lg:px-8 relative z-10">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-start">
       <div class="flex items-center gap-3">
@@ -1023,7 +998,6 @@
         <div>
           <div class="font-black text-sm text-white">CLASH OF BOXES • clashofboxes.com</div>
           <div class="text-xs text-white/50" data-i18n="footerRights">جميع الحقوق محفوظة © صراع الصناديق</div>
-          <!-- الروابط القانونية الجديدة -->
           <div class="flex flex-wrap items-center justify-center sm:justify-start gap-4 mt-3 text-[11px] font-bold text-white/40">
             <a href="/privacy.html" class="hover:text-appGold transition-colors" data-i18n="footerPrivacy">سياسة الخصوصية</a>
             <a href="/terms.html" class="hover:text-appGold transition-colors" data-i18n="footerTerms">شروط الخدمة</a>
@@ -1033,7 +1007,7 @@
       </div>
 
       <div class="flex flex-wrap items-center justify-center gap-3">
-        <a href="#download-box" class="px-4 py-2 rounded-xl bg-appSurface hover:bg-appCard border border-appGold/40 text-appGold text-xs font-black flex items-center gap-2 transition-all">
+        <a href="https://play.google.com/store/apps/details?id=com.ibrahim.neizad" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-appSurface hover:bg-appCard border border-appGold/40 text-appGold text-xs font-black flex items-center gap-2 transition-all">
           <i class="fa-brands fa-google-play"></i>
           <span data-i18n="navDownloadBtn">حمل اللعبة</span>
         </a>
@@ -1043,9 +1017,6 @@
 
   <!-- ================= JAVASCRIPT ================= -->
   <script>
-    // =========================================================================
-    // 1. METADATA FOR ALL 12 LANGUAGES (Matching main.dart _languageMeta)
-    // =========================================================================
     const LANGUAGE_META = [
       { code: 'ar', name: 'العربية', sub: 'Arabic', flag: '🇯🇴', dir: 'rtl' },
       { code: 'en', name: 'English', sub: 'English', flag: '🇺🇸', dir: 'ltr' },
@@ -1061,9 +1032,6 @@
       { code: 'zh', name: '中文', sub: 'Chinese', flag: '🇨🇳', dir: 'ltr' }
     ];
 
-    // =========================================================================
-    // 2. COMPLETE TRANSLATIONS FOR ALL 12 LANGUAGES (مع إضافة الروابط القانونية)
-    // =========================================================================
     const TRANSLATIONS = {
       ar: {
         navSubtitle: "حلبة صراع الصناديق العالمية",
@@ -1737,7 +1705,7 @@
         heroBadge: "🔥 新シーズン開幕 • 8つの対戦ゲームが1つのアプリに！",
         heroTitle1: "究極のアリーナへ",
         heroTitle2: "Clash of Boxes",
-        heroDesc: "戦略、スピード、物理演算、そして運が融合した究極のマルチプレイヤー対戦ゲーム！ボックス天秤、ソウルクラッシュ、 비밀の金庫、サバイバルトーナメントで世界中のプレイヤーと競い合おう！",
+        heroDesc: "戦略、スピード、物理演算、そして運が融合した究極のマルチプレイヤー対戦ゲーム！ボックス天秤、ソウルクラッシュ、秘密の金庫、サバイバルトーナメントで世界中のプレイヤーと競い合おう！",
         currStars: "スター",
         currCoins: "コイン",
         currSpark: "スパーク",
@@ -1788,9 +1756,6 @@
       }
     };
 
-    // =========================================================================
-    // 3. EXACT 20 ITEMS FROM box_souls.dart (kSoulBoxItemsCatalog)
-    // =========================================================================
     const SOUL_ITEMS_CATALOG = [
       { key: 'knife', emoji: '🔪', delta: -20, cat: 'attack', color: '#FF2A5F', ar: 'سكين طعن', en: 'Stabbing Knife', fr: 'Couteau', ru: 'Нож', pt: 'Faca' },
       { key: 'bomb', emoji: '💣', delta: -80, cat: 'attack', color: '#FF5722', ar: 'قنبلة متفجرة', en: 'Explosive Bomb', fr: 'Bombe', ru: 'Бомба', pt: 'Bomba' },
@@ -1816,9 +1781,6 @@
 
     let currentLang = 'ar';
 
-    // =========================================================================
-    // 4. LANGUAGE SWITCHER LOGIC
-    // =========================================================================
     function renderLanguageSelectors() {
       const menu = document.getElementById('langMenu');
       const quickBar = document.getElementById('quickLangBar');
@@ -1828,7 +1790,6 @@
       LANGUAGE_META.forEach(lang => {
         const isActive = lang.code === currentLang;
 
-        // Dropdown Item
         const btn = document.createElement('button');
         btn.className = `w-full px-3 py-2 rounded-xl flex items-center justify-between text-xs font-bold transition-all ${
           isActive ? 'bg-appGold text-black font-black' : 'text-white hover:bg-white/10'
@@ -1846,7 +1807,6 @@
         `;
         menu.appendChild(btn);
 
-        // Quick Bar Pill
         const pill = document.createElement('button');
         pill.className = `px-2.5 py-1 rounded-lg text-[11px] font-extrabold flex items-center gap-1.5 transition-all ${
           isActive
@@ -1890,9 +1850,6 @@
       updateVaultHintUI();
     }
 
-    // =========================================================================
-    // 5. RENDER 20 SOUL ITEMS CATALOG
-    // =========================================================================
     function getLocalizedSoulItemName(item) {
       if (currentLang === 'ar') return item.ar;
       if (currentLang === 'fr') return item.fr || item.en;
@@ -1928,25 +1885,20 @@
       });
     }
 
-    // =========================================================================
-    // 6. INTERACTIVE MINI-GAME 1: BALANCE SCALE SIMULATOR (box_scale.dart)
-    // =========================================================================
+    // Balance Scale Simulator
     let scaleTarget = 65;
     let scaleBoxes = [];
     let selectedScaleIndices = new Set();
 
     function initScaleSimulator() {
       selectedScaleIndices.clear();
-      // Generate 6 weights where 2 or 3 boxes sum up to targetWeight
       const pool = [10, 15, 20, 25, 30, 35, 40, 45];
       scaleBoxes = [];
       for (let i = 0; i < 6; i++) {
         const w = pool[Math.floor(Math.random() * pool.length)] + (i * 2);
         scaleBoxes.push(w);
       }
-      // Pick 2 or 3 random boxes to form the guaranteed solution target
       scaleTarget = scaleBoxes[0] + scaleBoxes[2] + scaleBoxes[4];
-      // Shuffle boxes
       scaleBoxes.sort(() => Math.random() - 0.5);
 
       document.getElementById('simTargetWeight').textContent = scaleTarget;
@@ -1976,7 +1928,6 @@
 
       document.getElementById('simMyWeight').textContent = currentSum;
 
-      // Render left pan boxes
       const leftPan = document.getElementById('simLeftPanBoxes');
       if (chosenWeights.length === 0) {
         leftPan.innerHTML = `<span class="text-[10px] text-white/40 font-bold">0 KG</span>`;
@@ -1986,7 +1937,6 @@
         ).join('');
       }
 
-      // Calculate physical beam angle
       const diff = scaleTarget - currentSum;
       const angle = Math.max(-16, Math.min(16, diff * 0.25));
       const beam = document.getElementById('scaleBeamContainer');
@@ -2020,9 +1970,7 @@
       });
     }
 
-    // =========================================================================
-    // 7. INTERACTIVE MINI-GAME 2: VAULT CODE CRACKER (box_vault.dart)
-    // =========================================================================
+    // Vault Code Cracker
     let vaultSecret = [];
     let vaultCurrentIdx = 0;
 
@@ -2098,9 +2046,7 @@
       }
     }
 
-    // =========================================================================
-    // 8. INTERACTIVE MINI-GAME 3: CLASH OF SOULS SIMULATOR (box_souls.dart)
-    // =========================================================================
+    // Clash of Souls Simulator
     let simSoulHp = 100;
     let simSoulBoxes = [];
 
@@ -2168,7 +2114,6 @@
       });
     }
 
-    // Switch Interactive Lab Tabs
     function switchLabTab(tab) {
       ['scale', 'vault', 'souls'].forEach(t => {
         const panel = document.getElementById(`labPanel-${t}`);
@@ -2185,7 +2130,6 @@
       });
     }
 
-    // Cycle Phone Mockup Featured Card
     let mockIndex = 0;
     const mockModes = [
       { emoji: '⚔️📦', ar: 'صراع الأرواح • 24 صندوقاً قاتلاً', en: 'Clash of Souls • 24 Deadly Boxes' },
@@ -2200,7 +2144,6 @@
       document.getElementById('mockFeaturedTitle').textContent = currentLang === 'ar' ? item.ar : item.en;
     }
 
-    // Copy Website Link
     function copyWebsiteLink() {
       const dummy = document.createElement('textarea');
       dummy.value = 'https://clashofboxes.com';
@@ -2213,7 +2156,6 @@
       txt.textContent = currentLang === 'ar' ? '✅ تم نسخ الرابط: clashofboxes.com' : '✅ Copied: clashofboxes.com';
     }
 
-    // Initialize Everything on Load
     window.onload = function () {
       setLanguage('ar');
       initScaleSimulator();
