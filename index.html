@@ -1,18 +1,19 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" class="dark scroll-smooth">
+<html lang="en" dir="ltr" class="dark scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Clash of Boxes | صراع الصناديق وأسرار الصناديق - اللعبة الرسمية</title>
-  <meta name="description" content="الموقع الرسمي للعبة صراع الصناديق (Clash of Boxes) وأسرار الصناديق! العب الآن صراع الأرواح، ميزان الصندوق، كسر شيفرة الخزنة، وصناديق الإقصاء. حملها مجاناً من Google Play!" />
+  <title>Clash of Boxes | Official Multiplayer Arena Game</title>
+  <meta name="description" content="Enter the Clash of Boxes multiplayer arena. Compete in 8 strategic games, tournaments, and challenges. Download free on Google Play and Huawei AppGallery!" />
   <meta name="keywords" content="Clash of Boxes, صراع الصناديق, أسرار الصناديق, اسرار الصناديق, لعبة الصناديق, صراع الأرواح, ميزان الصندوق, صندوق الخزنة, صناديق الإقصاء, صندوق الحظ, Box Souls, Box Scale, Box Vault, العاب اندرويد جماعية" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="Clash of Boxes Official" />
   <link rel="canonical" href="https://clashofboxes.com/" />
   <meta name="theme-color" content="#090A14" />
   <!-- Website Favicon -->
-  <link rel="icon" type="image/png" href="/cob.png" />
-  <link rel="apple-touch-icon" href="/cob.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/cob.png?v=1" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/cob.png?v=1" />
+  <link rel="apple-touch-icon" href="/cob.png?v=1" />
   <!-- Google Play App Association Meta Tag -->
   <meta name="google-play-app" content="app-id=com.ibrahim.neizad" />
 
@@ -234,14 +235,14 @@
 
   <!-- ================= TOP NAVIGATION BAR ================= -->
   <header class="sticky top-0 z-50 backdrop-blur-xl bg-[#090A14]/85 border-b border-white/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex flex-row-reverse items-center justify-between gap-3">
       
       <!-- Brand Logo -->
       <a href="#" class="flex items-center gap-3 group">
         <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-appAccentGold via-appGold to-amber-700 p-0.5 shadow-lg shadow-appGold/25 group-hover:scale-105 transition-transform">
           <div class="w-full h-full bg-[#121426] rounded-[14px] flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 bg-gradient-to-tr from-appGold/25 to-transparent"></div>
-            <i class="fa-solid fa-boxes-stacked text-appGold text-xl"></i>
+            <div class="absolute inset-0 bg-gradient-to-tr from-appGold/25 to-transparent pointer-events-none"></div>
+            <img src="/cob.png" alt="Clash of Boxes logo" class="relative z-10 w-full h-full object-contain rounded-[14px]" width="192" height="192" fetchpriority="high" />
           </div>
         </div>
         <div>
@@ -971,6 +972,15 @@
               <div class="text-start leading-tight">
                 <div class="text-[10px] font-extrabold uppercase opacity-80">GET IT ON</div>
                 <div class="text-xl font-black">Google Play</div>
+              </div>
+            </a>
+
+            <!-- Huawei AppGallery Download Button -->
+            <a id="huaweiAppGalleryDownloadLink" href="https://appgallery.huawei.com/app/C119867343" target="_blank" rel="noopener noreferrer" class="w-full py-4 px-6 rounded-2xl bg-[#C8102E] hover:bg-[#A80D26] text-white font-black flex items-center justify-center gap-3 text-lg shadow-lg transition-colors">
+              <i class="fa-solid fa-store text-3xl"></i>
+              <div class="text-start leading-tight">
+                <div class="text-[10px] font-extrabold uppercase opacity-80">DOWNLOAD ON</div>
+                <div class="text-xl font-black">Huawei AppGallery</div>
               </div>
             </a>
 
@@ -2160,7 +2170,7 @@
     }
 
     window.onload = function () {
-      setLanguage('ar');
+      setLanguage('en');
       initScaleSimulator();
       initVaultSimulator();
       initSoulsSimulator();
