@@ -1,10 +1,10 @@
 [{
-       "relation": ["delegate_permission/common.handle_all_urls"],
-       "target": {
-         "namespace": "android_app",
-         "package_name": "com.ibrahim.neizad",
-         "sha256_cert_fingerprints": [
-           "50:52:85:CB:0B:30:F4:05:62:27:47:F9:87:77:44:61:4F:0B:7C:81:D4:16:45:B5:DD:AD:20:DD:9A:C6:84:F4"
-         ]
-       }
-     }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.ibrahim.neizad",
+    "sha256_cert_fingerprints": [
+      "50:52:85:CB:0B:30:F4:05:62:27:47:F9:87:77:44:61:4F:0B:7C:81:D4:16:45:B5:DD:AD:20:DD:9A:C6:84:F4"
+    ]
+  }
+}]
