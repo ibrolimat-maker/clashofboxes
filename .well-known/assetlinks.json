@@ -4,6 +4,8 @@
     "namespace": "android_app",
     "package_name": "com.ibrahim.neizad",
     "sha256_cert_fingerprints": [
+      "EC:40:B8:F3:DD:5B:DC:A6:0E:DB:DF:36:E0:BB:84:59:D6:F8:DC:7B:EE:1B:D0:4A:CC:0B:33:83:8C:23:B8:A3",
+      "C8:3F:FA:FE:D4:88:6B:A9:BD:A5:10:A7:D2:D3:BD:59:2B:2B:3B:E0:2C:3D:1B:36:24:3C:9E:C9:2E:A3:DC:66",
       "50:52:85:CB:0B:30:F4:05:62:27:47:F9:87:77:44:61:4F:0B:7C:81:D4:16:45:B5:DD:AD:20:DD:9A:C6:84:F4"
     ]
   }
